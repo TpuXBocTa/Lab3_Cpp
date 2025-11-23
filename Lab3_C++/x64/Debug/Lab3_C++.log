@@ -1,0 +1,4 @@
+﻿  Lab3_C++.cpp
+C:\Users\Nikita\source\repos\Lab3_C++\Lab3_C++\Lab3_C++.cpp(388,89): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\Nikita\source\repos\Lab3_C++\Lab3_C++\Lab3_C++.cpp(393,105): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  Lab3_C++.vcxproj -> C:\Users\Nikita\source\repos\Lab3_C++\x64\Debug\Lab3_C++.exe
